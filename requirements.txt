@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+azure-ai-formrecognizer
+azure-core
+openai
+pandas
+openpyxl
+pydantic
+python-dotenv
+
+azure-ai-documentintelligence  
